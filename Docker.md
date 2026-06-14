@@ -1,0 +1,12 @@
+- [ ] Docker
+- [ ] Architecture
+- [ ] Container
+- [ ] Image 
+- [ ] Docker Hub 
+- [ ] Registry
+- [ ] Commands
+- [ ] Network , Port binding
+- [ ] Volumes
+- [ ] Docker File vs Docker compose
+- [ ] Docker multi stage
+- [ ] Docker automation

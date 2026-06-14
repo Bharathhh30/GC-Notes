@@ -1,0 +1,37 @@
+- [ ] More Focus
+	- [ ] Data Models
+		- [ ] Dunder Methods
+	- [ ] Iterators vs Iterables 
+		- [ ] __next__ vs __iter_______
+	- [ ] Generators
+	- [ ] Decorators
+	- [ ] Context Manager
+		- [ ] with usage and normal writing 
+		- [ ] enter vs exit
+	- [ ] Async
+	- [ ] Multithreading 
+	- [ ] Multiprocessing
+- [ ] OOPs
+	- [ ] Check stick notes in diary (mandatory)
+	- [ ] MRO
+	- [ ] Inheritance
+	- [ ] Abstraction
+	- [ ] Polymorphism
+	- [ ] Encapsulation
+	- [ ] Reference Counting / del / __Del
+	- [ ] Garbage Collector
+	- [ ] Duck Typing
+- [ ] Static , class methods
+- [ ] Exception Handling
+	- [ ] built in and custom exception
+- [ ] Debugging & Logging
+- [ ] Shallow vs Deep Copy
+- [ ] Functools wraps
+- [ ] Modules and Imports (Never Practiced)
+- [ ] Testing 
+	- [ ] Pytest
+	- [ ] UnitTest
+	- [ ] Mocking 
+	- [ ] TDD
+- [ ] Venv
+- [ ] PEP8

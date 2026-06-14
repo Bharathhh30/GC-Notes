@@ -1,0 +1,24 @@
+- [ ] Rest API knowlege
+- [ ] Fast API
+	- [ ] Background jobs
+	- [ ] Dependency Injection 
+	- [ ] Starlette
+	- [ ] Lifespan
+	- [ ] API spec vs Swagger docs
+- [ ] DRF (Never Learnt)
+- [ ] Monolithic
+- [ ] Microservices
+- [ ] GRPC
+- [ ] Kafka Vs RabbitMQ Vs Reddis Streams
+- [ ] Caching
+- [ ] Inter-service communication
+- [ ] Web socket
+- [ ] Sql Alchemy
+	- [ ] Create Engine
+	- [ ] Async Session
+	- [ ] Flush vs commit 
+	- [ ] which method will have await and which will not
+	- [ ] alembic migrations
+- [ ] N+1 Problem
+- [ ] Ngnix
+- [ ] CORS middleware

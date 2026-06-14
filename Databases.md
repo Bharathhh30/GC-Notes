@@ -1,0 +1,10 @@
+- [ ] SQL
+- [ ] No SQL
+- [ ] Database design
+- [ ] Locks 
+- [ ] Look table vs enums
+- [ ] given a scenario which DB would suit better
+- [ ] Read heavy vs write heavy scenarios
+- [ ] ACID - BASE
+- [ ] Normalization
+- [ ] Evaluation Order

@@ -1,0 +1,25 @@
+- [ ] Git init
+- [ ] git add
+- [ ] git remote
+- [ ] git branch
+- [ ] git rebase
+- [ ] git fetch
+- [ ] git pull
+- [ ] merge
+- [ ] cherry pick
+- [ ] git ref log
+- [ ] git revert rm rf etc
+- [ ] git checkout  ---- for detached HEAD state, show me the project exactly how it looked at this commit
+- [ ] git restore ---- throw away my changes and restore the last committed version, restore the file contents
+- [ ] git switch
+- [ ] No ff (True 3 way merge) vs ff (fast forward)
+- [ ] Never rebase on a public branches like main why ?
+- [ ] what to use git pull or git rebase ?
+- [ ] what are stash and sqash
+- [ ] reset vs revert ?
+- [ ] .gitignore vs exclude
+- [ ] git branch -d (deletes only if commits are merged ) vs -D (force delete)
+- [ ] git rebase vs git merge
+- [ ] in rebase -i , squash vs fixup
+----
+**Question A (The Safe-Guard Recovery):** "A developer accidentally executes a catastrophic `git reset --hard HEAD~5` on their laptop, instantly wiping out five critical unpushed commits from their active branch. They believe their week of work is gone forever because their workspace is empty. Given that the work was previously committed locally before the hard reset, what explicit recovery workflow can you use to completely restore their branch back to where it was?"

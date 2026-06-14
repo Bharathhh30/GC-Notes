@@ -1,0 +1,5 @@
+- [ ] SOLID Principles
+- [ ] Design Patterns
+	- [ ] Creational
+	- [ ] Structural 
+	- [ ] Behavoiural
